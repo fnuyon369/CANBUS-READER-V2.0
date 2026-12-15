@@ -18,10 +18,10 @@ class SettingsDialog(QtWidgets.QDialog):
         self.side = self._spin(st.tire_sidewall_mm, 0, 300, 0)
         self.rim = self._spin(st.default_rim_inch, 6, 30, 0)
         self.odo = self._spin(st.start_odo_km, 0, 1_000_000, 1)
-        form.addRow("Rasio gigi motor : roda", self.gear)
-        form.addRow("Tinggi sidewall ban (mm)", self.side)
-        form.addRow("Ukuran pelek default (inci)", self.rim)
-        form.addRow("Odometer awal (km)", self.odo)
+        form.addRow("Gear Ratio : roda", self.gear)
+        form.addRow("Tire Sidewall High (mm)", self.side)
+        form.addRow("Default Velg Size (inci)", self.rim)
+        form.addRow("Odometer Start (km)", self.odo)
         note = QtWidgets.QLabel("Kecepatan memakai sinyal MeterSpeedKmh bila ada; jika tidak, dihitung dari\n"
                                 "RPM motor, ukuran pelek, sidewall, dan rasio gigi. Jarak trip = integral\n"
                                 "kecepatan; Odo = odometer awal + trip. Berlaku saat data dimuat ulang.")
