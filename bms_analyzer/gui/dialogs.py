@@ -18,7 +18,7 @@ class SettingsDialog(QtWidgets.QDialog):
         self.side = self._spin(st.tire_sidewall_mm, 0, 300, 0)
         self.rim = self._spin(st.default_rim_inch, 6, 30, 0)
         self.odo = self._spin(st.start_odo_km, 0, 1_000_000, 1)
-        form.addRow("Gear Ratio : roda", self.gear)
+        form.addRow("Gear Ratio : Wheel", self.gear)
         form.addRow("Tire Sidewall High (mm)", self.side)
         form.addRow("Default Velg Size (inci)", self.rim)
         form.addRow("Odometer Start (km)", self.odo)
