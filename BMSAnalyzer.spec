@@ -29,7 +29,7 @@ pyz = PYZ(a.pure)
 icon = str(ROOT / "assets" / "icon.ico") if sys.platform == "win32" else None
 
 if ONEFILE:
-    exe = EXE(pyz, a.scripts, a.binaries, a.datas, [], name="BMSAnalyzer", console=False, icon=icon, upx=False)
+    exe = EXE(pyz, a.scripts, a.binaries, a.datas, [], name="CANBusREADER", console=False, icon=icon, upx=False)
 else:
-    exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="BMSAnalyzer", console=False, icon=icon, upx=False)
-    coll = COLLECT(exe, a.binaries, a.datas, upx=False, name="BMSAnalyzer")
+    exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="CANBusREADER", console=False, icon=icon, upx=False)
+    coll = COLLECT(exe, a.binaries, a.datas, upx=False, name="CANBusREADER")
